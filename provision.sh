@@ -30,7 +30,7 @@ TYPESCRIPT_VERSION="${TYPESCRIPT_VERSION:-7.0.2}"
 BUN_VERSION="${BUN_VERSION:-1.4.4}"
 UV_VERSION="${UV_VERSION:-0.13.4}"
 PYTHON_VERSION="${PYTHON_VERSION:-3.15.0}"
-RUST_VERSION="${RUST_VERSION:-1.99.1}"
+RUST_VERSION="${RUST_VERSION:-1.100.1}"
 # Playwright's version picks its browsers' builds and the system libraries
 # they need, which come with it.
 PLAYWRIGHT_VERSION="${PLAYWRIGHT_VERSION:-1.64.1}"
